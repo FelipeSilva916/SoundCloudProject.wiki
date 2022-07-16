@@ -37,3 +37,13 @@ Request that friends and classmates visit the application and try 'breaking it' 
 **Phase 6: Deployment**
 Deploy the application to Heroku, and repeat phase 5.
 Once the website is free of bugs, reset the database to have a clean application running without any test songs or albums.
+
+## Bonus Features (TBD):
+
+ - [ ] Optimize search bar to search for albums and/or artists.
+ - [ ] Comments (CRUD).
+ - [ ] Playlists (CRUD).
+ - [ ] User profile page.
+ - [ ] Like songs/albums/playlists.
+ - [ ] Follow other users.
+ - [ ] Count of song plays.
