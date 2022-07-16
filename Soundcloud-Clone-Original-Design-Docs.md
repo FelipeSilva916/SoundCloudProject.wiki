@@ -16,11 +16,14 @@ SoundCloud gives the user the ability to:
 In this phase, I create possible database schemas for my associations. Once completed, I create models and migrations and seed my data for the base data of the application.
 
 **Phase 2: Backend - Setup for User Authorization and API Routes (3 days)**
-I create GET, POST, PUT, and DELETE routes for my application. Some routes require the user to be authorized, these routes will contain a middleware that checks for this. Certain routes will also contain custom validations to check for various errors.
+I create GET, POST, PUT, and DELETE routes for my application. Some routes require the user to be authorized, which will contain a middleware that checks for this. Specific routes will also contain custom validations to check for various errors.
 
 **Phase 3: Front End - Authentication & Set-up (2 days)**
 Create base routes for the application, that will be connected to the backend API routes
 
  1. Landing Page: login, Sign-up, Demo-user login.
- 2. Home screen: Read all songs, read all albums, create songs, log out the user.
- 3.  
+ 2. Home screen: Read all songs and albums, create songs, and log out the user.
+ 3. Songs page: Create, Read, Update and Delete Songs.
+ 4. Albums page: Create, Read, Update, and Delete Albums.
+ 5. If the session user id is the creator of the song and/or the album, the user has access to update or delete the song/album.
+
