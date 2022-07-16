@@ -27,3 +27,13 @@ Create base routes for the application, that will be connected to the backend AP
  4. Albums page: Create, Read, Update, and Delete Albums.
  5. If the session user id is the creator of the song and/or the album, the user has access to update or delete the song/album.
 
+**Phase 4: Components (4 days)**
+Created components to keep the navigation page organized and free of clutter. Each action of the site, for example, creating a song or deleting an album, has its own component in the src folder. 
+The application uses [React H5 Audio Player](https://www.npmjs.com/package/react-h5-audio-player)  to play music. 
+
+**Phase 5: Clean up**
+Request that friends and classmates visit the application and try 'breaking it' to look for any mistakes or bugs. Spend time cleaning up spacing, changing pixels to em, and rem. Move divs around so that it makes more sense and is more user-friendly and intuitive. Add validations to fix uploading bugs.
+
+**Phase 6: Deployment**
+Deploy the application to Heroku, and repeat phase 5.
+Once the website is free of bugs, reset the database to have a clean application running without any test songs or albums.
