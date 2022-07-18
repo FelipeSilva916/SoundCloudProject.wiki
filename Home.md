@@ -1,3 +1,3 @@
 Welcome to the SoundCloud Clone Project wiki!
 
-For more 
+Click here for the Original Design 
