@@ -1,3 +1,3 @@
-Welcome to the SoundCloudProject wiki!
+Welcome to the SoundCloud Clone Project wiki!
 
-[New Page](https://github.com/FelipeSilva916/SoundCloudProject/wiki/New-Page)
+For more 
